@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <title>yumaloq</title>
+    <style>
+        .div{
+            width: 400px;
+            height: 400px;
+            background-color: white;
+            border-radius: 100%;
+            align-items: center;
+            margin: 90px;
+            position: absolute;
+            border: 10px solid black;
+            border-bottom-color:white;
+            border-left-color: white;
+            border-left-color: white;
+            border-right-color: white;
+            animation: sizeChange 2s infinite, colorChange 3s infinite;
+            transition: 1s;
+        }
+        .body{
+            width: 250px;
+            height: 250px;
+            background-color: white;
+            border-radius: 100%;
+            margin: 160px;
+            position: absolute;
+            align-items: center;
+            border: 10px solid rgb(220, 17, 17);
+            border-bottom-color:white;
+            border-left-color: white;
+            border-left-color: white;
+            border-right-color: white;
+            animation: sizeChange 3s infinite, colorChange 3s infinite;
+            transition: 1s;
+            
+        }
+        .loading{
+            width: 150px;
+            height: 150px;
+            background-color: white;
+            border-radius: 100%;
+            margin: 190px;
+            position: absolute;
+            align-items: center;
+            padding: 30px;
+            border: 10px solid rgb(17, 41, 220);
+            border-bottom-color:white;
+            border-left-color: white;
+            border-left-color: white;
+            border-right-color: white;
+            animation: sizeChange 1.8s infinite, colorChange 3s infinite;
+            transition: 1s;
+        }
+        @keyframes sizeChange {
+            100% {
+                 transform:rotate(360deg) ;
+            }
+        }
+    </style>
+</head>
+<body>  
+    <div class="div"></div>
+    <div class="body"></div>
+    <div class="loading"></div>
+</body>
+</html>
